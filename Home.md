@@ -55,13 +55,7 @@ Explore a documentação completa através dos módulos abaixo:
 
 ## ⚡ Guia de Inicialização Rápida (3 Minutos)
 
-```mermaid
-graph LR
-    A[1. Ingestao em watch/] --> B[2. Escaneamento e Proxies]
-    B --> C[3. Transcricao e Decupagem IA]
-    C --> D[4. Montagem Timeline Canvas 2D]
-    D --> E[5. Exportacao OTIO / XML / MP4]
-```
+![Fluxo Quickstart do CapIAu-Talho](images/quickstart-workflow.svg)
 
 1. **Ingestão:** Coloque seus vídeos, áudios ou fotos na pasta `watch/` ou aponte seus discos rígidos externos na interface.
 2. **Indexação Automática:** Clique em **Escanear watch/**. O backend extrai metadados via FFprobe, gera proxies H.264 ultra-leves e indexa os vetores visuais CLIP.
