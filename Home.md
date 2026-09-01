@@ -56,11 +56,11 @@ Explore a documentação completa através dos módulos abaixo:
 ## ⚡ Guia de Inicialização Rápida (3 Minutos)
 
 ```mermaid
-flowchart LR
-    A["1. Copiar para watch/"] --> B["2. Escanear e Gerar Proxies"]
-    B --> C["3. Transcrever e Decupar com IA"]
-    C --> D["4. Montar na Timeline Canvas 2D"]
-    D --> E["5. Exportar OTIO / XML / MP4"]
+graph LR
+    A[1. Ingestao em watch/] --> B[2. Escaneamento e Proxies]
+    B --> C[3. Transcricao e Decupagem IA]
+    C --> D[4. Montagem Timeline Canvas 2D]
+    D --> E[5. Exportacao OTIO / XML / MP4]
 ```
 
 1. **Ingestão:** Coloque seus vídeos, áudios ou fotos na pasta `watch/` ou aponte seus discos rígidos externos na interface.
